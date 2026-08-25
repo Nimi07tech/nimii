@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Happy Birthday, My Princess ❤️ | A Cinematic 3D Love Story</title>
+    <meta name="description" content="A luxury cinematic 3D birthday journey crafted with love, memories, music, and surprises." />
+    
+    <!-- Google Fonts Preconnect & High-Legibility Luxury Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;0,900;1,500;1,600;1,700&display=swap" rel="stylesheet" />
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Background Dynamic Particle & Starfield Canvas -->
+      <canvas id="particle-canvas"></canvas>
+
+      <!-- HUD Top Navigation Bar -->
+      <header class="hud-header" role="banner">
+        <div class="hud-left">
+          <button class="btn-hud" id="hud-back-btn" style="display: none;" aria-label="Previous Scene">
+            ‹ Back
+          </button>
+        </div>
+        <div class="hud-right">
+          <button class="btn-hud" id="hud-music-btn" aria-label="Toggle Romantic Music">
+            🎵 Play Music
+          </button>
+        </div>
+      </header>
+
+      <!-- Scene Viewport -->
+      <main id="scene-viewport" role="main" aria-live="polite">
+        <!-- Active scenes are mounted dynamically here -->
+      </main>
+
+      <!-- Bottom Progress Indicator -->
+      <nav class="progress-dots" id="progress-dots" aria-label="Experience Progress">
+        <!-- 10 dots generated here -->
+      </nav>
+
+      <!-- Cinematic Light Sweep Transition Overlay -->
+      <div id="light-sweep-overlay" aria-hidden="true"></div>
+    </div>
+
+    <!-- Main Module -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
